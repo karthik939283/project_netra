@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>College Library membership</h1>
+    <p>Welcome to the <b>College library</b>. Explore books and build your knowledge.</p>
+    <p><i>Read the instructions before applying.</i></p>
+    <a href="#">Go to Membership form</a>
+    <hr>
+
+    <h1>1.List</h1>
+    <h3>Documents Required</h3>
+    <ul>
+        <li>Student ID card</li>
+        <li>Student passport size photo</li>
+    </ul>
+    <h3>Application steps</h3>
+    <ol>
+        <li>Choose a membership type</li>
+        <li>Complete the form</li>
+        <li>Visit the Library</li>
+    </ol>
+    <dl>
+        <dt><b>ISBN</b></dt>
+        <dd>International Standard Book Number</dd>
+    </dl>
+    <hr>
+
+    <h1>2.Library hours</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Opening</th>
+                <th>Closing</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday to Friday</td>
+                <td>9:00 AM</td>
+                <td>6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>9:00 Am</td>
+                <td>1:00  Pm</td>
+            </tr>
+        </tbody>
+    </table>
+    <h1>3.Inline frame(iframe)</h1>
+    <iframe title ="Library Notice" srcdoc="<p>Return borrowed books wihin 14 days</p>"></iframe>
+    
+    <h1>4.Membership Form</h1>
+    <table>
+        <tr>
+            <td><lable>Full name</lable></td>
+            <td><input type ="text"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type ="email"></td>
+        </tr>
+        <tr>
+            <td><label>Membership</label></td>
+            <td>
+                <select>
+                    <option value="regular">Regular</option>
+                    <option value="premium">Premium</option>
+                    <option value="no">not accessed</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Reading Mode</td>
+            <td><input type ="radio">online<input type = "radio">offline</td>
+        </tr>
+        <tr>
+            <td><label>Interests</label></td>
+            <td>
+                <input type = "checkbox">Science
+                <input type = "checkbox">Literature
+            </td>
+        </tr>
+        <tr>
+            <td><label>Book Suggestions</label></td>
+            <td><textarea</td>
+        </tr>
+        <tr>
+            <td><input type = "checkbox"></td>
+            <td><label>I agree to the library rules</label></td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="Apply"></td>
+            <td><input type="reset" value="Reset"></td>
+        </tr>
+    </table>
+</body>
+</html>
